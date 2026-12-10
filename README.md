@@ -1,6 +1,14 @@
 # Data Science Internship — Prelytix Private Limited
 
-Hi, I'm **Prem Sanjeevbhai Bhatt**. This repository has all the practice code and daily tasks I completed during my 21-day Data Science internship at **Prelytix Private Limited, Anand**. Each folder contains the Python files I wrote while learning NumPy, Pandas, Matplotlib, Seaborn, and basic Machine Learning.
+Hi, I'm **Prem Sanjeevbhai Bhatt**. This repository has all the practice code and daily tasks I completed during my internship.
+
+| Detail | Info |
+|--------|------|
+| Name | Prem Sanjeevbhai Bhatt |
+| Internship | Data Science (21 days) |
+| Company | Prelytix Private Limited, Anand |
+| What's Inside | Practice code and daily tasks, one folder per day |
+| Topics Covered | NumPy, Pandas, Matplotlib, Seaborn, and basic Machine Learning |
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
