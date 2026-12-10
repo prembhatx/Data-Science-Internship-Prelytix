@@ -57,6 +57,8 @@ Instead of putting everything in one place, I grouped my daily folders by topic:
 
 #### Week 1: NumPy & Pandas
 
+> **Week 1 Focus:** Arrays, vectorization, DataFrames, cleaning messy data, and grouping records.
+
 * **Day 1 (18/11/2026) — `day_01_numpy_intro`**
   * Learned why NumPy arrays are faster than Python lists, how to create arrays (`zeros`, `ones`, `full`, `eye`, `arange`, `linspace`, random arrays), and how to check `shape`, `ndim`, `size`, and `dtype`.
   * Files: `numpy_getting_started.py`, `creating_arrays.py`, `built_in_array_creators.py`, `array_properties.py`, `array_properties_practice.py`, `array_practice.py`
@@ -82,6 +84,8 @@ Instead of putting everything in one place, I grouped my daily folders by topic:
   * Files: `groupby_split_apply_combine.py`, `merge_and_concat_basics.py`, `pivot_tables_and_crosstab.py`, `string_methods_pandas.py`, `export_and_eda_pipeline.py`, plus 4 tasks in `day_challenges/` using `titanic_passengers.csv`.
 
 #### Week 2: Matplotlib, Seaborn & EDA
+
+> **Week 2 Focus:** Turning raw numbers into clear charts, distributions, and exploratory insights.
 
 * **Day 7 (26/11/2026) — `day_07_matplotlib_basics`**
   * Started with Matplotlib and learned how to plot histograms using `plt.hist()` with custom bins and edge colors.
@@ -109,6 +113,8 @@ Instead of putting everything in one place, I grouped my daily folders by topic:
 
 #### Week 3: Machine Learning & Final Project
 
+> **Week 3 Focus:** Training basic regression, classification, and clustering models, then building our orbital project.
+
 * **Day 13 (03/12/2026) — `day_13_ml_regression_models`**
   * Learned the basic ML workflow: cleaning data, splitting into train/test sets (`train_test_split`), and predicting Titanic fares using `LinearRegression` and `DecisionTreeRegressor`.
   * Files: `fare_linear_regression.py`, `fare_decision_tree_regressor.py`
@@ -126,9 +132,9 @@ Instead of putting everything in one place, I grouped my daily folders by topic:
 ### Final Project: Satellite Monitoring and Classification (Days 16 to 19)
 
 * **Project Repo:** [satellite-monitoring-and-classification](https://github.com/ataraxia-ashish/satellite-monitoring-and-classification)
-* **Status:** Demo version (work in progress)
+* **Status:** `Demo / In Progress`
 
-This is a team project I worked on with my classmate **Ashish Makwana** to classify Earth-orbit objects as active satellites or space debris and display them on a 3D web map.
+> **Team Work:** A joint project with **Ashish Makwana** to classify Earth-orbit objects as active satellites or debris and view them on a 3D map.
 
 * **What I worked on (Web App):** I built the web application using **React, Vite, Tailwind CSS, TypeScript, and Express** so users can view Earth, Moon, and Solar System orbits in 3D, filter by orbit type (LEO, MEO, GEO, HEO), upload a CSV file, and see objects colored by how debris-like their orbit is.
 * **What my teammate worked on (ML Model):** Ashish handled the CelesTrak dataset cleaning, orbital feature engineering, training the `HistGradientBoosting` classifier, and testing it across breakup events (getting an honest F1 score of **0.82** on LEO debris).
@@ -142,5 +148,5 @@ This is a team project I worked on with my classmate **Ashish Makwana** to class
 ---
 
 ### Progress & Thanks
-- This covers Days 1 to 19 of my internship. I will update Days 20 and 21 once the final wrap-up is done.
+- **Current Progress:** `Days 1–19 Done` · `Days 20–21 Pending` — I will update Days 20 and 21 once the final wrap-up is done.
 - Thank you to **Mr. Mayank Rajput** at **Prelytix Private Limited** for teaching and guiding us throughout this internship.
