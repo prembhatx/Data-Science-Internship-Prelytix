@@ -20,12 +20,15 @@ Hi, I'm **Prem Sanjeevbhai Bhatt**. This repository has all the practice code an
 > **Quick Note:** A clean, practical record of what I learned and built each day during my TYBCA internship.
 
 ### About Me & Internship
-- **Name:** Prem Sanjeevbhai Bhatt
-- **Class:** TYBCA
-- **Company:** Prelytix Private Limited, Anand
-- **Guide:** Mr. Mayank Rajput
-- **Duration:** 18/11/2026 to 12/12/2026 (21 Days)
-- **Tools & Libraries:** Python, NumPy, Pandas, Matplotlib, Seaborn, Scikit-Learn, VS Code, Google Colab, Kaggle
+
+| Detail | Info |
+|--------|------|
+| Name | Prem Sanjeevbhai Bhatt |
+| Class | TYBCA |
+| Company | Prelytix Private Limited, Anand |
+| Guide | Mr. Mayank Rajput |
+| Duration | 18/11/2026 to 12/12/2026 (21 Days) |
+| Tools & Libraries | Python, NumPy, Pandas, Matplotlib, Seaborn, Scikit-Learn, VS Code, Google Colab, Kaggle |
 
 ---
 
