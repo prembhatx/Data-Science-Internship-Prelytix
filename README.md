@@ -2,6 +2,15 @@
 
 Hi, I'm **Prem Sanjeevbhai Bhatt**. This repository has all the practice code and daily tasks I completed during my 21-day Data Science internship at **Prelytix Private Limited, Anand**. Each folder contains the Python files I wrote while learning NumPy, Pandas, Matplotlib, Seaborn, and basic Machine Learning.
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+
+> **Quick Note:** A clean, practical record of what I learned and built each day during my TYBCA internship.
+
 ### About Me & Internship
 - **Name:** Prem Sanjeevbhai Bhatt
 - **Class:** TYBCA
