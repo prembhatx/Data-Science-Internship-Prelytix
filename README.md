@@ -4,7 +4,7 @@ Hi, I'm **Prem Sanjeevbhai Bhatt**. This repository has all the practice code an
 
 | Detail | Info |
 |--------|------|
-| Name | Prem Sanjeevbhai Bhatt |
+| Name | Prem Sanjeevkumar Bhatt |
 | Internship | Data Science (21 days) |
 | Company | Prelytix Private Limited, Anand |
 | What's Inside | Practice code and daily tasks, one folder per day |
@@ -23,7 +23,7 @@ Hi, I'm **Prem Sanjeevbhai Bhatt**. This repository has all the practice code an
 
 | Detail | Info |
 |--------|------|
-| Name | Prem Sanjeevbhai Bhatt |
+| Name | Prem Sanjeevkumar Bhatt |
 | Class | TYBCA |
 | Company | Prelytix Private Limited, Anand |
 | Guide | Mr. Mayank Rajput |
